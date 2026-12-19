@@ -23,3 +23,44 @@ If item B lists item A as a dependency, changing A places B in scope. Change Rad
 This is decision support over the records in the imported map. It does not inspect a repository, infer missing relationships, run tests, or certify that every affected area has been found. Keep the system model current and review the results with the relevant owners.
 
 Released under the MIT License.
+
+---
+
+## Architecture & Repository Map
+
+```mermaid
+flowchart TD
+    root["Change-Radar"]
+    root --> n0["app.js: JavaScript module"]
+    root --> n1["index.html: Web application entry page"]
+    root --> n2["style.css: Stylesheet"]
+```
+
+## Project Overview
+
+| Attribute | Details |
+| --- | --- |
+| **Repository** | `Change-Radar` |
+| **Status** | Active repository |
+| **Files (tracked scope)** | 6 |
+| **Primary Languages** | HTML (1), CSS (1), JavaScript (1) |
+| **Tests** | None detected |
+| **CI / Workflows** | Not configured |
+| **License** | Present (`LICENSE`) |
+
+## Repository Structure
+
+| Path | Type | Files | Purpose |
+| --- | --- | ---: | --- |
+| `.gitignore` | File | 1 | Git ignore rules |
+| `app.js` | File | 1 | JavaScript module |
+| `index.html` | File | 1 | Web application entry page |
+| `LICENSE` | File | 1 | License terms |
+| `README.md` | File | 1 | Project documentation |
+| `style.css` | File | 1 | Stylesheet |
+
+## Quick Reference Commands
+
+| Task | Command |
+| --- | --- |
+| **Local preview** | `python3 -m http.server 8000` |
